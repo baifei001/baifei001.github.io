@@ -96,6 +96,9 @@ export default defineValaxyConfig<UserThemeConfig>({
     //音乐播放器，如需要配置，请查看https://github.com/metowolf/MetingJS
     addonMeting({
       global: true,
+      options: {
+        animationIn: true,
+      },
       /** @see https://github.com/metowolf/MetingJS */
       props: {
         id: '6623710444',
