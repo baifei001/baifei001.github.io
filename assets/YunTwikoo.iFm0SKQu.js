@@ -1,0 +1,1 @@
+import{E as e,G as t,_ as n,b as r}from"./framework.Cj6tkOp_.js";import{n as i,r as a}from"./addons.CrgFJYA4.js";import"./client.jNbNEwok.js";import{t as o}from"./client._putSO9e.js";var s=e({__name:`YunTwikoo`,setup(e){return a(o)||i(o).useTwikooWithOptions(),(e,i)=>(t(),r(`div`,null,[...i[0]||=[n(`div`,{id:`tcomment`,w:`full`},null,-1)]]))}});export{s as default};

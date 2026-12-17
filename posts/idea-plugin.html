@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="https://imgpub.hhhhhy.kim/57/可莉.png">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{margin:0;opacity:0!important}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  var observer = new MutationObserver(check);
+  var timer = maxDuration ? setTimeout(reveal, maxDuration) : void 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    observer.disconnect();
+    clearTimeout(timer);
+    document.removeEventListener("load", check, true);
+    removeEventListener("load", reveal);
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    if (!document.body) return;
+    var links = document.head.querySelectorAll('link[rel~="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      var link = links[i];
+      if (!link.disabled && !link.sheet) return;
+    }
+    reveal();
+  }
+  observer.observe(document.documentElement, { childList: true });
+  observer.observe(document.head, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["media", "rel", "disabled"]
+  });
+  document.addEventListener("load", check, true);
+  addEventListener("load", reveal);
+})(5000)</script>
+    <script>
+    const locale = localStorage.getItem('valaxy-locale') || "zh-CN";
+    document.documentElement.setAttribute('lang', locale);
+    </script>
+    
+  <script type="module" crossorigin src="/assets/index.DHoRCfEF.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.Cj6tkOp_.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.M4jhOkzL.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.BtbtbAvF.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.BcemdzMM.js">
+  <link rel="modulepreload" crossorigin href="/assets/vue.BT5UveGE.lHx5yyUV.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.BoUPalnZ.js">
+  <link rel="modulepreload" crossorigin href="/assets/client.jNbNEwok.js">
+  <link rel="modulepreload" crossorigin href="/assets/module.Dghhedrs.js">
+  <link rel="modulepreload" crossorigin href="/assets/composables.CAF7bSBf.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunFooter.Dnbbp3oG.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.BZpo_xaf.js">
+  <link rel="modulepreload" crossorigin href="/assets/utils.2aj1KS7b.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunOverlay.C9u-tLFw.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunAdBoard.BmZVEvOC.js">
+  <link rel="modulepreload" crossorigin href="/assets/YunCard.BZrlJ6wX.js">
+  <link rel="modulepreload" crossorigin href="/assets/sanitize.DgVZ_sV9.js">
+  <link rel="modulepreload" crossorigin href="/assets/AppLink.JoI69Wzb.js">
+  <link rel="modulepreload" crossorigin href="/assets/Primitive.B0T7nFCk.js">
+  <link rel="modulepreload" crossorigin href="/assets/Teleport.iZskCdq6.js">
+  <link rel="modulepreload" crossorigin href="/assets/useForwardProps.Fxy4aFyT.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.Cxx55L8b.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.CoM5tMve.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.NVxI7dG7.css">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="modulepreload" crossorigin href="/assets/AppLink.JoI69Wzb.js">
+<link rel="modulepreload" crossorigin href="/assets/post.BAn0y9CE.js">
+<link rel="modulepreload" crossorigin href="/assets/YunLayoutWrapper.BZpo_xaf.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCard.BZrlJ6wX.js">
+<link rel="modulepreload" crossorigin href="/assets/YunAdBoard.BmZVEvOC.js">
+<link rel="modulepreload" crossorigin href="/assets/YunCollectionMobile.Czv1Ro_T.js">
+<link rel="modulepreload" crossorigin href="/assets/idea-plugin.CZwzTAwn.js">
+<link rel="modulepreload" crossorigin href="/assets/ValaxyMain.DN4nncob.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPageHeader.DhL56dTE.js">
+<link rel="modulepreload" crossorigin href="/assets/localMenu.Bx1TdSss.js">
+<link rel="modulepreload" crossorigin href="/assets/YunPostMeta.BSscpj7d.js">
+<link rel="modulepreload" crossorigin href="/assets/YunSponsor.CAWt4XVp.js">
+<link rel="modulepreload" crossorigin href="/assets/YunComment.ZBX1SKxo.js">
+<link rel="modulepreload" crossorigin href="/assets/YunOverlay.C9u-tLFw.js">
+<link rel="modulepreload" crossorigin href="/assets/YunFooter.Dnbbp3oG.js">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDEA插件开发 - 基础环境搭建 - -BaiFei Blog-</title>
+<link rel="stylesheet" href="https://unpkg.com/aplayer/dist/APlayer.min.css">
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="由于我是基于IntelliJ IDEA 2024.1.4开发的，所以需要手动下载上面的这个插件，低版本IDE的是捆绑的无需下载 下载Plugin Devkit这个插件之后，来到新建项目页面，会出现下面这个IDE 插件选项，选中后，填写基础项目信息，然后创建项目 创建项目之后，默认是Gradle项目，首次需要下载依赖啥的，所以加载时间可能会较长，推荐修改下载源，这里我是修改了本地Gradle的下载源…">
+<meta property="og:description" content="由于我是基于IntelliJ IDEA 2024.1.4开发的，所以需要手动下载上面的这个插件，低版本IDE的是捆绑的无需下载 下载Plugin Devkit这个插件之后，来到新建项目页面，会出现下面这个IDE 插件选项，选中后，填写基础项目信息，然后创建项目 创建项目之后，默认是Gradle项目，首次需要下载依赖啥的，所以加载时间可能会较长，推荐修改下载源，这里我是修改了本地Gradle的下载源…">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="-BaiFei Blog-">
+<meta property="og:title" content="IDEA插件开发 - 基础环境搭建">
+<meta property="og:image" content="https://imgpub.hhhhhy.kim/57/plugin01.png">
+<meta property="og:image:alt" content="IDEA插件开发 - 基础环境搭建">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://baifei.cc.cd/posts/idea-plugin">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="由于我是基于IntelliJ IDEA 2024.1.4开发的，所以需要手动下载上面的这个插件，低版本IDE的是捆绑的无需下载 下载Plugin Devkit这个插件之后，来到新建项目页面，会出现下面这个IDE 插件选项，选中后，填写基础项目信息，然后创建项目 创建项目之后，默认是Gradle项目，首次需要下载依赖啥的，所以加载时间可能会较长，推荐修改下载源，这里我是修改了本地Gradle的下载源…">
+<meta name="twitter:image" content="https://imgpub.hhhhhy.kim/57/plugin01.png">
+<meta name="twitter:title" content="IDEA插件开发 - 基础环境搭建">
+<link rel="icon" href="https://imgpub.hhhhhy.kim/57/可莉.png" type="image/png">
+<meta name="generator" content="Valaxy 1.6.4">
+<link rel="alternate" type="application/rss+xml" title="-BaiFei Blog-" href="https://baifei.cc.cd/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="-BaiFei Blog-" href="https://baifei.cc.cd/atom.xml">
+<link rel="canonical" href="https://baifei.cc.cd/posts/idea-plugin">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu is-nimbo-nav z-$yun-z-nav-menu fixed bg-transparent" data-v-78605ef6><!--  --><div class="inline-flex justify-start items-center flex-1 gap-1" data-v-78605ef6><button type="button" class="vt-hamburger menu-btn sidebar-toggle yun-action-btn leading-4 lg:hidden!" aria-label="mobile navigation" aria-expanded="false" z="$yun-z-menu-btn" data-v-78605ef6><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="首页" title="首页" data-v-78605ef6 data-v-e23b94a7><!--[--><div class="i-ri-home-4-line" aria-hidden="true" data-v-e23b94a7></div><!--]--></a><div class="hidden lg:contents" data-v-78605ef6><!--[--><a href="/posts/" class="va-link yun-nav-menu-item yun-action-btn z-$yun-z-nav-menu" aria-label="博客文章" title="博客文章" data-v-78605ef6 data-v-e23b94a7><!--[--><div class="i-ri-article-line" aria-hidden="true" data-v-e23b94a7></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-78605ef6><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-78605ef6><!----><span class="font-light truncate">-BaiFei Blog-</span></div></div><div class="inline-flex justify-end items-center flex-1 gap-1" data-v-78605ef6><!-- <template v-if="!app.isMobile && themeConfig.nav">
+        <template v-for="item in themeConfig.nav" :key="item.text">
+          <AppLink
+            v-if="'link' in item"
+            :to="item.link"
+            class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+            inline-flex cursor="pointer"
+            hover="bg-white/80 dark:bg-black/80"
+            z="$yun-z-menu-btn"
+          >
+            {{ item.text }}
+          </AppLink>
+          <template v-else-if="'items' in item" />
+        </template>
+      </template> --><button type="button" class="yun-action-btn hidden sm:inline-flex" title="切换语言" aria-label="切换语言" data-v-78605ef6><div i-ri-translate class="transition transform" aria-hidden="true"></div></button><button type="button" class="yun-action-btn yun-toggle-dark" title="切换深色模式" aria-label="切换深色模式" data-v-78605ef6><div i="ri-sun-line dark:ri-moon-line" aria-hidden="true"></div></button><!--[--><button type="button" class="yun-search-btn yun-action-btn popup-trigger" title="搜索" aria-label="搜索" aria-expanded="false"><svg class="yun-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="yun-search-icon-lens" cx="10.5" cy="10.5" r="7.5" transform="rotate(45 10.5 10.5)"></circle><line class="yun-search-icon-handle" x1="19" y1="19" x2="5" y2="5"></line><line class="yun-search-icon-cross" x1="19" y1="5" x2="5" y2="19"></line></svg></button><!----><!--]--></div></div><!--[--><!----><!----><!--]--><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><button type="button" class="back-to-top yun-icon-btn" aria-label="回到顶部" title="回到顶部" tabindex="-1" aria-hidden="true" style=""><div class="back-to-top-arrow" i-ri-arrow-up-s-line aria-hidden="true"></div></button><!--]--><!--[--><!--[--><!-- eslint-disable-next-line vue/component-name-in-template-casing --><meting-js fixed="true" id="6623710444" server="netease" type="playlist" lyricHidden="true" style=""></meting-js><!--]--><!--]--><!----><!--]--><div class="min-h-screen flex flex-col"><!----><div class="mt-12 md:mt-24 yun-layout-wrapper-content yun-layout-wrapper__content"><!--[--><div class="yun-layout-left gap-4 sticky top-$yun-margin-top w-80"><!--[--><!--[--><div class="yun-card flex-center overflow-hidden p-4 min-h-sm" flex="~ col gap-1" min-h="100px" bg="$va-c-bg-light" data-v-85cf1894><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-85cf1894><!--[--><div class="site-info gap-1 items-center text-center" flex="~ col" p="t-8"><a href="/about" class="site-author-avatar inline-flex-center"><div class="relative yun-author-avatar"><div class="absolute size-full avatar-bg bg-image-$yun-home-hero-image-background-image filter-blur-2xl op-30"></div><img class="rounded-full size-full bg-white dark:bg-white/20 p-1 m-0 absolute" src="https://imgpub.hhhhhy.kim/57/favicon.jpg" alt="avatar" width="100" height="100" fetchpriority="high"><span class="has-message site-author-status absolute"><span class="site-author-status-emoji">💛</span><span class="site-author-status-msg-wrap"><span class="site-author-status-msg">The moonlight is beautiful.</span></span></span></div></a><a href="/about" class="site-author-name font-black font-serif text-$va-c-text op-80 hover:op-100 flex-center">BaiFei</a><a href="/about/site" class="site-name text-lg leading-loose">-BaiFei Blog-</a><p class="site-subtitle block op-70" text="xs">私はあなたが好きです</p><div class="site-description">会有人帮我砍断婚车的车轴吗？</div></div><div class="yun-gradient-line my-3"></div><nav class="site-nav has-hover-pill" text-xl><span class="site-nav-hover-pill" style="width:0px;height:0px;transform:translate3d(0px, 0px, 0);" aria-hidden="true"></span><a href="/archives/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="归档" aria-label="归档"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-archive-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-archive-fill" aria-hidden="true"></div><span class="text-xs">归档</span></div><span class="count text-base">7</span></a><a href="/categories/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="分类" aria-label="分类"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-folder-2-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-folder-2-fill" aria-hidden="true"></div><span class="text-xs">分类</span></div><span class="count text-base">6</span></a><a href="/tags/" class="post-classify-nav-item gap-1 w-20 p-2" flex="~ col center" title="标签" aria-label="标签"><div flex="~ col" class="inline-flex-center gap-1"><!-- Use CSS to toggle icons based on router-link-active class to avoid SSR hydration mismatch --><div class="text-2xl icon-default i-ri-price-tag-3-line" aria-hidden="true"></div><div class="text-2xl icon-active i-ri-price-tag-3-fill" aria-hidden="true"></div><span class="text-xs">标签</span></div><span class="count text-base">17</span></a></nav><!--[--><div class="yun-gradient-line my-3"></div><div class="links-of-author"><!--[--><a class="links-of-author-item yun-icon-btn" rel="noopener" href="/atom.xml" title="RSS" aria-label="RSS" target="_blank" style="color:orange;"><div class="i-ri-rss-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://github.com/baifei001" title="GitHub" aria-label="GitHub" target="_blank" style="color:#6e5494;"><div class="i-ri-github-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://music.163.com/#/user/home?id=4902768049" title="网易云音乐" aria-label="网易云音乐" target="_blank" style="color:#C20C0C;"><div class="i-ri-netease-cloud-music-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="https://space.bilibili.com/3461574415092490?spm_id_from=333.1007.0.0" title="哔哩哔哩" aria-label="哔哩哔哩" target="_blank" style="color:#FF8EB3;"><div class="i-ri-bilibili-line icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn social-link-invert-in-dark" rel="noopener" href title="Twitter" aria-label="Twitter" target="_blank" style="color:black;"><div class="i-ri-twitter-x-fill icon" aria-hidden="true"></div></a><a class="links-of-author-item yun-icon-btn" rel="noopener" href="mailto:3209210984@qq.com" title="E-Mail" aria-label="E-Mail" target="_blank" style="color:#8E71C1;"><div class="i-ri-mail-line icon" aria-hidden="true"></div></a><!--]--></div><!--]--><!--[--><div class="yun-gradient-line my-3"></div><div class="yun-sidebar-links links flex-center flex-wrap gap-1" data-v-af9dc297><!--[--><a href="/links/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="友链" aria-label="友链" style="--yun-sidebar-link-accent:hotpink;" data-v-af9dc297><!--[--><div class="i-ri-attachment-2 icon" aria-hidden="true" data-v-af9dc297></div><!--]--></a><a href="/girls/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="感情故事" aria-label="感情故事" style="--yun-sidebar-link-accent:hotpink;" data-v-af9dc297><!--[--><div class="i-ri-heart-3-line icon" aria-hidden="true" data-v-af9dc297></div><!--]--></a><a href="/categories/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="分类" aria-label="分类" style="--yun-sidebar-link-accent:dodgerblue;" data-v-af9dc297><!--[--><div class="i-ri-apps-line icon" aria-hidden="true" data-v-af9dc297></div><!--]--></a><a href="/tags/" class="va-link yun-sidebar-link link-item yun-action-btn has-accent" title="标签" aria-label="标签" style="--yun-sidebar-link-accent:dodgerblue;" data-v-af9dc297><!--[--><div class="i-ri-bookmark-3-line icon" aria-hidden="true" data-v-af9dc297></div><!--]--></a><!--]--></div><!--]--><!--]--></div><!----></div><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--]--><!--]--></div><!----><main class="yun-main lt-md:w-full" flex="~ center"><!--[--><div class="content w-full md:w-3xl lg:w-2xl xl:w-2xl 2xl:w-4xl" flex="~ col grow" p="lt-md:0"><div class="yun-card flex-center overflow-hidden yun-main-card has-post-status" flex="col" min-h="100px" bg="$va-c-bg-light" m="0" data-v-85cf1894><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-85cf1894><!--[--><div class="yun-reading-actions"><div data-yun-author-note-actions></div><!----></div><div class="mt-8 mb-4"><!--[--><header class="post-header" data-v-2f977fad><h1 class="post-title flex-center" p="2" text="center" font="serif bold" style="color:" data-v-2f977fad><!--v-if--><span inline-flex class="leading-none" data-yun-vt-page-title="/posts/idea-plugin" data-v-2f977fad>IDEA插件开发 - 基础环境搭建</span></h1></header><!--]--></div><!--[--><!--[--><!--[--><!--[--><!--[--><div class="post-status-icons"><!--[--><!--[--><!--[--><span data-state="closed" data-grace-area-trigger class="post-status-bookmark is-top" tabindex="0" role="img" aria-label="置顶"><span class="i-ri-pushpin-line" aria-hidden="true"></span></span><!--v-if--><!--]--><!--]--><!--]--></div><!--]--><div flex="~ center" text="sm" class="post-meta-col post-meta gap-4"><div class="post-time flex items-center gap-4"><span class="posted-time inline-flex-center gap-1" title="发表于2025-05-05 00:00:00"><div class="inline-block" i-ri-calendar-line></div><time class="op-80">2025-05-05</time></span><!----></div><!--[--><!--]--><div class="inline-flex-center gap-4"><div class="inline-flex-center post-counter gap-4"><span class="word-count inline-flex-center gap-1" title="本文字数"><div class="inline-block" i-ri-file-word-line></div><span class="op-80">657</span></span><span class="reading-time inline-flex-center gap-1" title="阅读时长"><div i-ri-timer-line></div><time class="op-80">3m</time></span></div><!----><!----><!----></div></div><!--]--><!----><div class="inline-flex mt-2" text="sm" py="1"><a href="/categories?category=IDEA%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91" class="yun-post-badge post-category inline-flex-center text-xs" px-2 h="7" border rounded-full><div m="x-1" inline-flex i-ri-folder-2-line></div><span>IDEA插件开发</span></a><span mx="2"></span><div class="post-tags inline-flex" items="center" gap="1" flex="wrap 1" justify="end"><!--[--><a href="/tags/?tag=JAVA" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>JAVA</span></a><a href="/tags/?tag=%E7%AC%94%E8%AE%B0" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>笔记</span></a><a href="/tags/?tag=%E6%8F%92%E4%BB%B6" class="yun-post-badge post-tag inline-flex-center text-xs" px-2 h="7" rounded-full border><span>插件</span></a><!--]--></div></div><!--]--><!--]--><!--]--><div p="x-4 b-8" class="sm:px-6 md:px-10 lg:px-12 2xl:px-16" w="full"><!--[--><!--]--><!--[--><!-- <Transition appear> --><article class="markdown-body"><!--[--><!----><!----><!--[--><!--]--><!--[--><h2 id="插件开发步骤" tabindex="-1">插件开发步骤 <a class="header-anchor" href="#插件开发步骤" aria-label="Permalink to &quot;插件开发步骤&quot;">​</a></h2><h3 id="_1、创建基础项目结构" tabindex="-1">1、创建基础项目结构 <a class="header-anchor" href="#_1、创建基础项目结构" aria-label="Permalink to &quot;1、创建基础项目结构&quot;">​</a></h3><figure><img src="https://imgpub.hhhhhy.kim/57/plugin01.png" alt="plugin01.png" loading="lazy" decoding="async"></figure><ul><li>由于我是基于<code>IntelliJ IDEA 2024.1.4</code>开发的，所以需要手动下载上面的这个插件，低版本IDE的是捆绑的无需下载</li></ul><h3 id="_2、创建项目" tabindex="-1">2、创建项目 <a class="header-anchor" href="#_2、创建项目" aria-label="Permalink to &quot;2、创建项目&quot;">​</a></h3><ul><li>下载<code>Plugin Devkit</code>这个插件之后，来到新建项目页面，会出现下面这个<code>IDE 插件</code>选项，选中后，填写基础项目信息，然后创建项目</li></ul><figure><img src="https://imgpub.hhhhhy.kim/57/plugin02.png" alt="plugin02.png" loading="lazy" decoding="async"></figure><h3 id="_3、项目基础配置" tabindex="-1">3、项目基础配置 <a class="header-anchor" href="#_3、项目基础配置" aria-label="Permalink to &quot;3、项目基础配置&quot;">​</a></h3><ul><li>创建项目之后，默认是Gradle项目，首次需要下载依赖啥的，所以加载时间可能会较长，推荐修改下载源，这里我是修改了本地Gradle的下载源</li><li>首先找到根目录下的<code>init.d</code>文件夹，我本地的路径为<code>E:\Gradle\gradle-8.2\init.d</code>,然后在里面新建一个<code>init.gradle</code>文件，然后复制粘贴下面的代码</li></ul><div class="language-gradle"><button title="Copy code" class="copy"></button><span class="lang">gradle</span><pre class="shiki shiki-themes github-light github-dark vp-code"><code v-pre><span class="line"><span>allprojects {</span></span>
+<span class="line"><span> repositories {</span></span>
+<span class="line"><span>     mavenLocal()</span></span>
+<span class="line"><span>     maven { name &quot;Alibaba&quot; ; url &quot;https://maven.aliyun.com/repository/public&quot; } </span></span>
+<span class="line"><span>     maven { name &quot;Bstek&quot; ; url &quot;https://nexus.bsdn.org/content/groups/public/&quot; } </span></span>
+<span class="line"><span>     mavenCentral()</span></span>
+<span class="line"><span> }</span></span>
+<span class="line"><span> </span></span>
+<span class="line"><span> buildscript {</span></span>
+<span class="line"><span>     repositories {</span></span>
+<span class="line"><span>         maven { name &quot;Alibaba&quot; ; url &#39;https://maven.aliyun.com/repository/public&#39; } </span></span>
+<span class="line"><span>         maven { name &quot;Bstek&quot; ; url &#39;https://nexus.bsdn.org/content/groups/public/&#39; } </span></span>
+<span class="line"><span>         maven { name &quot;M2&quot; ; url &#39;https://plugins.gradle.org/m2/&#39; }</span></span>
+<span class="line"><span>     }</span></span>
+<span class="line"><span> }</span></span>
+<span class="line"><span>}</span></span></code></pre><button class="code-block-unfold-btn"></button></div><ul><li>然后就是进入刚刚创建的项目，找到<code>build.gradle.kts</code>文件,参照我下面的代码修改一些地方的代码，关键的地方都有写注释</li></ul><div class="language-java"><button title="Copy code" class="copy"></button><span class="lang">java</span><pre class="shiki shiki-themes github-light github-dark vp-code"><code v-pre><span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">plugins {</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  id</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;java&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  id</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;org.jetbrains.kotlin.jvm&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">) version </span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;1.9.24&quot;</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  id</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;org.jetbrains.intellij&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">) version </span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;1.17.3&quot;</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">group </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;"> &quot;com.baifei&quot;</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">version </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;"> &quot;1.0&quot;</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">repositories {</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  mavenCentral</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">()</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">// Configure Gradle IntelliJ Plugin</span></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">// Read more: https://plugins.jetbrains.com/docs/intellij/tools-gradle-intellij-plugin.html</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">intellij {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  version.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;2023.2.6&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)    </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">//测试用的IDE版本</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  type.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;IC&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">) </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">// IC为社区版，IU为专业版</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  plugins.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">listOf</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">/* Plugin Dependencies */</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">))</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">dependencies {      </span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">//添加依赖，下面是一些示例依赖</span></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">  // Lombok 依赖（需同时添加 compileOnly 和 annotationProcessor）</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  compileOnly</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;org.projectlombok:lombok:1.18.32&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  annotationProcessor</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;org.projectlombok:lombok:1.18.32&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">  /* Jackson */</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  implementation</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;com.fasterxml.jackson.core:jackson-databind:2.15.2&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  implementation</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;com.fasterxml.jackson.core:jackson-core:2.15.2&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  implementation</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;com.fasterxml.jackson.core:jackson-annotations:2.15.2&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">  implementation</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;org.json:json:20231013&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">}</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">tasks {</span></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">  // Set the JVM compatibility versions</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  withType</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">&lt;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">JavaCompile</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">&gt;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;"> {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      sourceCompatibility </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;"> &quot;17&quot;</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      targetCompatibility </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;"> &quot;17&quot;</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      options.encoding </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;"> &quot;UTF-8&quot;</span><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D;">     //设置编码为UTF-8，不然会出现中文乱码</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  }</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  withType</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">&lt;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">org.jetbrains.kotlin.gradle.tasks.KotlinCompile</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">&gt;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;"> {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      kotlinOptions.jvmTarget </span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583;">=</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;"> &quot;17&quot;</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  patchPluginXml {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      sinceBuild.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;232&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      untilBuild.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;242.*&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">)</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  signPlugin {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      certificateChain.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(System.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">getenv</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;CERTIFICATE_CHAIN&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">))</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      privateKey.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(System.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">getenv</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;PRIVATE_KEY&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">))</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      password.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(System.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">getenv</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;PRIVATE_KEY_PASSWORD&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">))</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  }</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  publishPlugin {</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">      token.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">set</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(System.</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0;">getenv</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">(</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF;">&quot;PUBLISH_TOKEN&quot;</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">))</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">  }</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8;">}</span></span></code></pre><button class="code-block-unfold-btn"></button></div><ul><li>然后如果使用JAVA语言开发而不是使用kotlin的话，可以把默认生成的kotlin文件修改成JAVA，便于区分</li><li>如此这般，基础环境就已经搭建完成</li></ul><p>(待续…)</p><!--]--><!--]--><!----><!----></article><!-- </Transition> --><!--]--><!--[--><!--[--><!--[--><div class="yun-sponsor-container flex-center flex-col w-full" m="t-6"><button type="button" class="sponsor-button" title="我很可爱，请给我钱！" aria-label="我很可爱，请给我钱！" aria-expanded="false"><span class="sponsor-button-icon i-ri-heart-fill" aria-hidden="true"></span></button><div class="qrcode-container"><div class="qrcode-inner flex flex-col items-center"><div class="sponsor-description">我很可爱，请给我钱！</div><div class="sponsor-methods"><!--[--><a class="sponsor-method-card" href="http://imgpub.hhhhhy.kim/57/支付宝.jpg" target="_blank" rel="noopener noreferrer" title="支付宝" style="--yun-sponsor-color:#00A3EE;"><div class="sponsor-method-qr"><img class="sponsor-method-img" loading="lazy" decoding="async" src="http://imgpub.hhhhhy.kim/57/支付宝.jpg" alt="支付宝" title="支付宝"></div><div class="sponsor-method-label"><span class="i-ri-alipay-line sponsor-method-icon" aria-hidden="true"></span><span class="sponsor-method-name">支付宝</span></div></a><a class="sponsor-method-card" href="http://imgpub.hhhhhy.kim/57/微信.jpg" target="_blank" rel="noopener noreferrer" title="微信支付" style="--yun-sponsor-color:#2DC100;"><div class="sponsor-method-qr"><img class="sponsor-method-img" loading="lazy" decoding="async" src="http://imgpub.hhhhhy.kim/57/微信.jpg" alt="微信支付" title="微信支付"></div><div class="sponsor-method-label"><span class="i-ri-wechat-pay-line sponsor-method-icon" aria-hidden="true"></span><span class="sponsor-method-name">微信支付</span></div></a><!--]--></div></div></div></div><ul class="post-copyright" m="y-4"><li class="post-copyright-author"><strong>本文作者：</strong><span>BaiFei</span></li><li class="post-copyright-link"><strong>本文链接：</strong><a href="https://baifei.cc.cd/posts/idea-plugin" target="_blank" rel="noopener noreferrer" title="本文链接">https://baifei.cc.cd/posts/idea-plugin</a></li><li class="post-copyright-license"><strong>版权声明：</strong><span>本博客所有文章除特别声明外，均默认采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" target="_blank" rel="noopener" title="CC BY-NC-SA 4.0 ">CC BY-NC-SA</a> 许可协议。</span></li></ul><!--]--><!--]--><!--]--></div><!--]--></div><!----></div><!--[--><!--]--><!--[--><nav class="post-nav" aria-label="文章导航"><div class="post-nav-item"><a href="/posts/resume-project" class="post-nav-link post-nav-prev" title="简历项目开发日记"><span class="icon i-ri-arrow-left-s-line" aria-hidden="true"></span><span class="title">简历项目开发日记</span></a></div><div class="post-nav-item"><a href="/posts/ValaxyLog" class="post-nav-link post-nav-next" title="Valaxy使用日志"><span class="title">Valaxy使用日志</span><span class="icon i-ri-arrow-right-s-line" aria-hidden="true"></span></a></div></nav><!--]--><!--[--><!--]--><!--[--><div class="yun-card flex-center overflow-hidden comment yun-comment sm:p-6 lg:px-12 xl:px-16" flex="col" min-h="100px" bg="$va-c-bg-light" w="full" p="4" data-v-85cf1894><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center" data-v-85cf1894><!--[--><div class="w-full"><!----></div><!--]--></div><!----></div><!--]--><!--[--><!--
+    Empty placeholder, meant to be overridden by the user (see demo/yun/components/YunAdBoard.vue).
+    Recommended wrapper component: <YunAdBoardCard>.
+    `v-if="false"` renders a comment node instead of a real element: this avoids the SSR hydration
+    crash a raw `<template>` causes (#711), while still adding no gap to the parent flex layout,
+    which an empty `<div>` would (ab57216f).
+  --><!----><!--]--><!--[--><!--]--><!--[--><!--]--></div><!--]--></main><!--[--><!----><!----><!----><!--]--><!--]--><!--[--><!----><!----><!--]--></div><footer flex="~ col" class="relative yun-footer va-footer px-4 py-4 pt-0 text-$va-c-text-light w-full mt-14 blog-footer" bg="white dark:$va-c-bg-soft" text="center sm" data-v-691aec42><div class="yun-cloud absolute top--10 left-0 right-0"><svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" fill="var(--yun-c-cloud)"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="48" y="0"></use><use xlink:href="#gentle-wave" x="48" y="3"></use><use xlink:href="#gentle-wave" x="48" y="5"></use><use xlink:href="#gentle-wave" x="48" y="7"></use></g></svg></div><!----><div class="copyright flex justify-center items-center gap-2" p="1"><span> © <!--[-->2023 - <!--]--> 2026</span><a class="animate-pulse inline-flex" href="https://www.yunyoujun.cn/sponsors/" target="_blank" title="Sponsor YunYouJun"><div class="i-ri-cloud-line"></div></a><span>BaiFei</span></div><div class="powered" m="2"><span>由 <a href="https://github.com/YunYouJun/valaxy.git" target="_blank" rel="noopener">Valaxy</a> <span class="op-60">v1.6.4</span> 驱动</span><span mx-1>|</span><span><span>主题</span><span mx-1>-</span><a href="https://github.com/YunYouJun/valaxy.git" title="valaxy-theme-yun" target="_blank">Yun</a><span class="ml-1 op-60">v1.6.4</span></span></div><!--[--><dl class="site-stats" data-v-691aec42><div data-v-691aec42><dt data-v-691aec42><i class="i-ri-time-line" aria-hidden="true" data-v-691aec42></i>本站运行</dt><dd data-v-691aec42>-- <small data-v-691aec42>天</small> <span class="clock" data-v-691aec42>--:--:--</span></dd></div><div data-v-691aec42><dt data-v-691aec42><i class="i-ri-eye-line" aria-hidden="true" data-v-691aec42></i>总访问量</dt><dd id="busuanzi_value_site_pv" data-v-691aec42>…</dd></div><div data-v-691aec42><dt data-v-691aec42><i class="i-ri-group-line" aria-hidden="true" data-v-691aec42></i>访客人数</dt><dd id="busuanzi_value_site_uv" data-v-691aec42>…</dd></div></dl><!----><!--]--><div class="yun-footer-gradient"></div></footer></div><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerIntroPlaying":false,"bannerAnimationDone":false},"routerStore":{},"app":{"showLoading":true},"site":{}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://baifei.cc.cd/#identity","@type":"Person","name":"BaiFei","url":"https://baifei.cc.cd/","image":{"@id":"https://baifei.cc.cd/posts/idea-plugin#/schema/image/1"},"sameAs":["https://github.com/baifei001","https://music.163.com/#/user/home?id=4902768049","https://space.bilibili.com/3461574415092490?spm_id_from=333.1007.0.0"]},{"@id":"https://baifei.cc.cd/#website","@type":"WebSite","description":"会有人帮我砍断婚车的车轴吗？","inLanguage":"zh-CN","name":"-BaiFei Blog-","url":"https://baifei.cc.cd/","publisher":{"@id":"https://baifei.cc.cd/#identity"}},{"@id":"https://baifei.cc.cd/posts/idea-plugin#webpage","@type":"WebPage","dateModified":"2025-05-05T00:00:00.000Z","datePublished":"2025-05-05T00:00:00.000Z","description":"由于我是基于IntelliJ IDEA 2024.1.4开发的，所以需要手动下载上面的这个插件，低版本IDE的是捆绑的无需下载 下载Plugin Devkit这个插件之后，来到新建项目页面，会出现下面这个IDE 插件选项，选中后，填写基础项目信息，然后创建项目 创建项目之后，默认是Gradle项目，首次需要下载依赖啥的，所以加载时间可能会较长，推荐修改下载源，这里我是修改了本地Gradle的下载源…","name":"IDEA插件开发 - 基础环境搭建","url":"https://baifei.cc.cd/posts/idea-plugin","breadcrumb":{"@id":"https://baifei.cc.cd/posts/idea-plugin#breadcrumb"},"isPartOf":{"@id":"https://baifei.cc.cd/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://baifei.cc.cd/posts/idea-plugin"]}]},{"@id":"https://baifei.cc.cd/posts/idea-plugin#article","dateModified":"2025-05-05T00:00:00.000Z","datePublished":"2025-05-05T00:00:00.000Z","description":"由于我是基于IntelliJ IDEA 2024.1.4开发的，所以需要手动下载上面的这个插件，低版本IDE的是捆绑的无需下载 下载Plugin Devkit这个插件之后，来到新建项目页面，会出现下面这个IDE 插件选项，选中后，填写基础项目信息，然后创建项目 创建项目之后，默认是Gradle项目，首次需要下载依赖啥的，所以加载时间可能会较长，推荐修改下载源，这里我是修改了本地Gradle的下载源…","headline":"IDEA插件开发 - 基础环境搭建","inLanguage":"zh-CN","thumbnailUrl":"https://imgpub.hhhhhy.kim/57/plugin01.png","url":"https://baifei.cc.cd/posts/idea-plugin","@type":["Article","BlogPosting"],"author":{"@id":"https://baifei.cc.cd/#identity"},"image":{"@id":"https://baifei.cc.cd/posts/idea-plugin#/schema/image/2"},"isPartOf":{"@id":"https://baifei.cc.cd/posts/idea-plugin#webpage"},"mainEntityOfPage":{"@id":"https://baifei.cc.cd/posts/idea-plugin#webpage"},"publisher":{"@id":"https://baifei.cc.cd/#identity"}},{"@id":"https://baifei.cc.cd/posts/idea-plugin#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"-BaiFei Blog-","item":"https://baifei.cc.cd/","position":1},{"@type":"ListItem","name":"Posts","item":"https://baifei.cc.cd/posts/","position":2},{"@type":"ListItem","name":"IDEA插件开发 - 基础环境搭建","item":"https://baifei.cc.cd/posts/idea-plugin","position":3}]},{"@id":"https://baifei.cc.cd/posts/idea-plugin#/schema/image/1","@type":"ImageObject","contentUrl":"https://imgpub.hhhhhy.kim/57/favicon.jpg","inLanguage":"zh-CN","url":"https://imgpub.hhhhhy.kim/57/favicon.jpg"},{"@id":"https://baifei.cc.cd/posts/idea-plugin#/schema/image/2","@type":"ImageObject","contentUrl":"https://imgpub.hhhhhy.kim/57/plugin01.png","inLanguage":"zh-CN","url":"https://imgpub.hhhhhy.kim/57/plugin01.png"}]}</script>
+  <div id="valaxy-teleports"></div>
+  
+</body>
+</html>

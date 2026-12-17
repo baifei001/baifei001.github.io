@@ -1,0 +1,1 @@
+import{t as e}from"./YunLayoutWrapper.BZpo_xaf.js";import{t}from"./YunPostList.BlN2r08T.js";import{E as n,G as r,ct as i,v as a,w as o}from"./framework.Cj6tkOp_.js";var s=n({__name:`posts`,setup(n){return(n,s)=>{let c=t,l=e;return r(),a(l,null,{default:i(()=>[o(c)]),_:1})}}});export{s as default};

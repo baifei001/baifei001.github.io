@@ -1,0 +1,1 @@
+import{G as e,X as t,t as n,v as r}from"./framework.Cj6tkOp_.js";var i=n({},[[`render`,function(n,i){let a=t(`RouterView`);return e(),r(a)}]]);export{i as default};
