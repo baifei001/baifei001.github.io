@@ -23,6 +23,7 @@ components.d.ts
 public/valaxy-fuse-list.json
 
 # valaxy rss
+.valaxy/rss-assets.json
 public/feed.xml
 
 # valaxy rss

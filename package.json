@@ -3,6 +3,9 @@
   "type": "module",
   "version": "0.0.0",
   "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "build": "npm run build:ssg",
     "build:spa": "valaxy build",
@@ -12,14 +15,17 @@
     "serve": "vite preview"
   },
   "dependencies": {
-    "valaxy": "0.23.2",
+    "valaxy": "1.6.4",
     "valaxy-addon-components": "^0.1.0",
     "valaxy-addon-live2d": "^0.3.0",
-    "valaxy-addon-meting": "^0.1.4",
-    "valaxy-addon-twikoo": "^0.0.3",
-    "valaxy-theme-yun": "0.23.2"
+    "valaxy-addon-meting": "^0.2.1",
+    "valaxy-addon-twikoo": "^0.0.5",
+    "valaxy-theme-yun": "1.6.4",
+    "vue": "^3.5.41",
+    "vue-router": "^5.0.0"
   },
   "devDependencies": {
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "vite": "^8.4.0"
   }
 }
